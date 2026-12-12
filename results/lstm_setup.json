@@ -1,0 +1,17 @@
+{
+  "epochs": 200,
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "tensorflow": "2.13.1",
+  "test_windows": 193,
+  "thesis": {
+    "RMSE": 1.6958,
+    "MAPE %": 1.12,
+    "R2": 0.9333
+  }
+}

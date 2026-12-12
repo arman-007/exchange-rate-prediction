@@ -1,0 +1,46 @@
+{
+  "DT": {
+    "criterion": "squared_error",
+    "max_features": "auto",
+    "min_samples_leaf": "1",
+    "min_samples_split": "4",
+    "splitter": "random"
+  },
+  "KNN": {
+    "algorithm": "auto",
+    "n_neighbors": "5"
+  },
+  "RF": {
+    "bootstrap": "False",
+    "max_depth": "None",
+    "max_features": "auto",
+    "min_samples_leaf": "6",
+    "n_estimators": "100"
+  },
+  "BRR": {
+    "compute_score": "True",
+    "lambda_1": "1e-08",
+    "lambda_2": "0.1",
+    "tol": "1e-05"
+  },
+  "KRR": {
+    "alpha": "1",
+    "kernel": "linear"
+  },
+  "XGBoost": {
+    "booster": "gblinear",
+    "learning_rate": "0.1",
+    "n_estimators": "500"
+  },
+  "AdaBoost": {
+    "base_estimator": "DecisionTreeRegressor(max_depth=10)",
+    "learning_rate": "1.8",
+    "n_estimators": "50"
+  },
+  "Extra Tree": {
+    "bootstrap": "False",
+    "max_features": "auto",
+    "min_samples_split": "6",
+    "n_estimators": "100"
+  }
+}
